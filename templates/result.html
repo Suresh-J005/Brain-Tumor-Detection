@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+
+<h1 class="title">Brain Tumor Medical Report</h1>
+
+<div class="report">
+    <h2>Patient Scan</h2>
+    <img src="{{ img_path }}" class="scan">
+
+    <hr>
+
+    <p><b>Detected Tumor Type:</b> {{ prediction }}</p>
+    <p><b>Risk Level:</b>
+        {% if prediction == "Glioma" %} High
+        {% elif prediction == "Meningioma" %} Medium
+        {% elif prediction == "Pituitary" %} Medium
+        {% else %} Low
+        {% endif %}
+    </p>
+
+    <p><b>Model Accuracy:</b> 92%</p>
+    <p><b>Safety Status:</b>
+        {% if prediction == "No Tumor" %} Safe
+        {% else %} Needs Medical Attention
+        {% endif %}
+    </p>
+
+    <hr>
+
+    <h3>Doctor’s Medical Opinion</h3>
+    <p>
+        Based on MRI scan analysis and deep learning evaluation,
+        the detected condition requires professional clinical verification.
+        This result should be reviewed by a certified neurologist.
+    </p>
+
+    <h3>Medical Precautions</h3>
+    <ul>
+        <li>Immediate consultation with a neurologist</li>
+        <li>Follow-up MRI scans as prescribed</li>
+        <li>Avoid smoking, alcohol, and stress</li>
+        <li>Maintain regular sleep and balanced nutrition</li>
+    </ul>
+
+    <h3>Important Note</h3>
+    <p class="note">
+        This report is generated using Artificial Intelligence and
+        is intended for educational and screening purposes only.
+        Final diagnosis must be made by a qualified medical doctor.
+    </p>
+
+    <p><b>Model Accuracy Score:</b> {{ accuracy }}%</p>
+
+
+    <br>
+    <a href="/download-report" class="btn">Download Medical Report</a>
+</div>
+
+</body>
+</html>

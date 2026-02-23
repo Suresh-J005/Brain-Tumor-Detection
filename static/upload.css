@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    padding:0;
+    background-image: url("brain.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.title{
+    text-align:center;
+    margin-top:40px;
+    color:white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.upload-box{
+    width:350px;
+    margin:80px auto;
+    padding:30px;
+    background: rgba(255,255,255,0.9);
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+.upload-box button{
+    padding:10px 20px;
+    background:#28a745;
+    border:none;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.upload-box button:hover{
+    background:#218838;
+}

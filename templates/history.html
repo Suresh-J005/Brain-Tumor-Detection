@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='history.css') }}">
+</head>
+<body>
+
+<h2 class="title">User Prediction History</h2>
+
+<table>
+<tr>
+  <th>User</th>
+  <th>Tumor Type</th>
+  <th>Accuracy</th>
+  <th>Date</th>
+</tr>
+
+{% for r in records %}
+<tr>
+  <td>{{ r[1] }}</td>
+  <td>{{ r[2] }}</td>
+  <td>{{ r[3] }}%</td>
+  <td>{{ r[4] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>

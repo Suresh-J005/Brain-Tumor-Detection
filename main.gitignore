@@ -1,0 +1,13 @@
+# Ignore the brain tumor dataset folders (too large for GitHub)
+data/
+dataset/
+brain_tumor_dataset/ 
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+
+# (Optional) Ignore saved models if your .h5 file ends up being larger than 100MB
+# models/*.h5
